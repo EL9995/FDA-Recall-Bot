@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T02:04:31Z",
+ "generated": "2026-12-02T02:32:16Z",
  "sources": [
   {
    "name": "FDA Recalls, Market Withdrawals, & Safety Alerts",
@@ -12,6 +12,32 @@
  ],
  "note": "Collected from FDA.gov every few hours. Not every recall is posted on FDA.gov (USDA FSIS handles most meat, poultry and egg recalls). Always confirm at FDA.gov.",
  "recalls": [
+  {
+   "id": "dechra-veterinary-products-llc-recalls-eighteen-lots-tzedr-tiletamine-and-zolazepam-a11for-injection",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/dechra-veterinary-products-llc-recalls-eighteen-lots-tzedr-tiletamine-and-zolazepam-a11for-injection",
+   "fda_publish_date": "2026-12-01",
+   "brands": "Tzed",
+   "product": "Tiletamine and zolazepam for injection, 100mg/mL, 5 mL vials",
+   "types": [
+    "Animal & Veterinary"
+   ],
+   "reason": "Due to a Potential Presence of Particulate Matter",
+   "company": "Dechra Veterinary Products, LLC",
+   "terminated": false,
+   "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "first_seen": "2026-12-02T02:30:28Z",
+   "retrieved": "2026-12-02T02:30:32Z",
+   "status": "confirmed",
+   "photos": [
+    {
+     "src": "https://www.fda.gov/files/front_label_tzed_tiletamine_and_zolazepam_for_injection_100mg-ml_net_content_5ml-2.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/front_label_tzed_tiletamine_and_zolazepam_for_injection_100mg-ml_net_content_5ml-2.jpg?itok=Q5dLMi_Q",
+     "alt": "(Front Label) Tzed tiletamine and zolazepam for injection 100mg/mL, Net Content: 5mL"
+    }
+   ],
+   "company_announcement_date": "2026-12-01"
+  },
   {
    "id": "kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
@@ -29,7 +55,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-01T02:03:39Z",
-   "retrieved": "2026-12-01T02:03:44Z",
+   "retrieved": "2026-12-02T02:30:35Z",
    "status": "confirmed",
    "photos": [
     {
@@ -57,7 +83,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-28T07:49:30Z",
-   "retrieved": "2026-11-30T08:22:54Z",
+   "retrieved": "2026-12-02T02:30:37Z",
    "status": "confirmed",
    "photos": [
     {
@@ -84,7 +110,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-28T07:49:30Z",
-   "retrieved": "2026-11-30T08:22:56Z",
+   "retrieved": "2026-12-02T02:30:39Z",
    "status": "confirmed",
    "photos": [
     {
@@ -116,7 +142,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-28T07:49:30Z",
-   "retrieved": "2026-11-30T08:22:58Z",
+   "retrieved": "2026-12-02T02:30:41Z",
    "status": "confirmed",
    "photos": [
     {
@@ -143,7 +169,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-27T21:17:13Z",
-   "retrieved": "2026-12-01T02:03:46Z",
+   "retrieved": "2026-12-02T02:30:43Z",
    "status": "confirmed",
    "photos": [],
    "company_announcement_date": "2026-11-24"
@@ -163,7 +189,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-25T08:34:43Z",
-   "retrieved": "2026-11-30T08:23:01Z",
+   "retrieved": "2026-12-02T02:30:46Z",
    "status": "confirmed",
    "photos": [
     {
@@ -199,7 +225,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-24T22:26:47Z",
-   "retrieved": "2026-12-01T02:03:48Z",
+   "retrieved": "2026-12-02T02:30:48Z",
    "status": "confirmed",
    "photos": [
     {
@@ -255,7 +281,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-24T22:26:47Z",
-   "retrieved": "2026-12-01T02:03:51Z",
+   "retrieved": "2026-12-02T02:30:50Z",
    "status": "confirmed",
    "photos": [
     {
@@ -287,7 +313,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-24T09:54:24Z",
-   "retrieved": "2026-11-30T08:23:03Z",
+   "retrieved": "2026-12-02T02:30:52Z",
    "status": "confirmed",
    "photos": [
     {
@@ -320,7 +346,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-24T09:54:24Z",
-   "retrieved": "2026-11-30T08:23:05Z",
+   "retrieved": "2026-12-02T02:30:54Z",
    "status": "confirmed",
    "photos": [
     {
@@ -361,7 +387,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-21T07:08:18Z",
-   "retrieved": "2026-11-30T08:23:07Z",
+   "retrieved": "2026-12-02T02:30:57Z",
    "status": "confirmed",
    "photos": [],
    "company_announcement_date": "2026-11-20"
@@ -381,7 +407,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-20T20:20:45Z",
-   "retrieved": "2026-12-01T02:03:53Z",
+   "retrieved": "2026-12-02T02:30:59Z",
    "status": "confirmed",
    "photos": [
     {
@@ -413,7 +439,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-20T20:20:45Z",
-   "retrieved": "2026-12-01T02:03:55Z",
+   "retrieved": "2026-12-02T02:31:01Z",
    "status": "confirmed",
    "photos": [
     {
@@ -484,7 +510,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-20T20:20:45Z",
-   "retrieved": "2026-12-01T02:03:58Z",
+   "retrieved": "2026-12-02T02:31:03Z",
    "status": "confirmed",
    "photos": [
     {
@@ -510,7 +536,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-20T07:16:01Z",
-   "retrieved": "2026-11-30T08:23:09Z",
+   "retrieved": "2026-12-02T02:31:05Z",
    "status": "confirmed",
    "photos": [],
    "company_announcement_date": "2026-11-17"
@@ -530,7 +556,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-20T07:16:01Z",
-   "retrieved": "2026-11-30T08:23:11Z",
+   "retrieved": "2026-12-02T02:31:08Z",
    "status": "confirmed",
    "photos": [
     {
@@ -571,7 +597,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-19T07:25:59Z",
-   "retrieved": "2026-11-30T08:23:14Z",
+   "retrieved": "2026-12-02T02:31:10Z",
    "status": "confirmed",
    "photos": [],
    "company_announcement_date": "2026-11-09"
@@ -592,7 +618,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-19T07:25:59Z",
-   "retrieved": "2026-11-30T08:23:16Z",
+   "retrieved": "2026-12-02T02:31:12Z",
    "status": "confirmed",
    "photos": [
     {
@@ -624,7 +650,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-18T07:28:57Z",
-   "retrieved": "2026-11-30T08:23:18Z",
+   "retrieved": "2026-12-02T02:31:14Z",
    "status": "confirmed",
    "photos": [
     {
@@ -656,7 +682,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-17T20:55:40Z",
-   "retrieved": "2026-11-30T08:23:20Z",
+   "retrieved": "2026-12-02T02:31:17Z",
    "status": "confirmed",
    "photos": [
     {
@@ -688,7 +714,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-17T20:55:40Z",
-   "retrieved": "2026-11-30T08:23:22Z",
+   "retrieved": "2026-12-02T02:31:19Z",
    "status": "confirmed",
    "photos": [
     {
@@ -724,7 +750,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-14T06:23:38Z",
-   "retrieved": "2026-11-30T08:23:24Z",
+   "retrieved": "2026-12-02T02:31:21Z",
    "status": "confirmed",
    "photos": [],
    "company_announcement_date": "2026-11-13",
@@ -745,7 +771,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-14T06:23:38Z",
-   "retrieved": "2026-11-30T08:23:26Z",
+   "retrieved": "2026-12-02T02:31:23Z",
    "status": "confirmed",
    "photos": [
     {
@@ -787,7 +813,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-12T19:54:49Z",
-   "retrieved": "2026-11-30T08:23:28Z",
+   "retrieved": "2026-12-02T02:31:26Z",
    "status": "confirmed",
    "photos": [
     {
@@ -819,7 +845,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-12T19:54:49Z",
-   "retrieved": "2026-11-30T08:23:31Z",
+   "retrieved": "2026-12-02T02:31:28Z",
    "status": "confirmed",
    "photos": [
     {
@@ -850,7 +876,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-11T06:20:56Z",
-   "retrieved": "2026-11-30T08:23:33Z",
+   "retrieved": "2026-12-02T02:31:30Z",
    "status": "confirmed",
    "photos": [
     {
@@ -882,7 +908,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-11T06:20:56Z",
-   "retrieved": "2026-11-30T08:23:35Z",
+   "retrieved": "2026-12-02T02:31:32Z",
    "status": "confirmed",
    "photos": [],
    "company_announcement_date": "2026-11-10"
@@ -902,7 +928,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-09T22:21:56Z",
-   "retrieved": "2026-11-30T08:23:37Z",
+   "retrieved": "2026-12-02T02:31:34Z",
    "status": "confirmed",
    "photos": [
     {
@@ -928,7 +954,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-09T22:21:56Z",
-   "retrieved": "2026-11-30T08:23:39Z",
+   "retrieved": "2026-12-02T02:31:36Z",
    "status": "confirmed",
    "photos": [
     {
@@ -960,7 +986,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-03T19:03:55Z",
-   "retrieved": "2026-11-30T08:23:41Z",
+   "retrieved": "2026-12-02T02:31:38Z",
    "status": "confirmed",
    "photos": [
     {
@@ -1001,7 +1027,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-11-03T01:14:58Z",
-   "retrieved": "2026-11-30T08:23:43Z",
+   "retrieved": "2026-12-02T02:31:41Z",
    "status": "confirmed",
    "photos": [
     {
@@ -11688,7 +11714,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-01T02:04:03Z",
+   "retrieved": "2026-12-02T02:31:46Z",
    "status": "confirmed"
   },
   {
@@ -11701,7 +11727,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-01T02:04:05Z",
+   "retrieved": "2026-12-02T02:31:48Z",
    "status": "confirmed"
   },
   {
@@ -11714,7 +11740,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-01T02:04:07Z",
+   "retrieved": "2026-12-02T02:31:50Z",
    "status": "confirmed"
   },
   {
@@ -11727,7 +11753,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-01T02:04:10Z",
+   "retrieved": "2026-12-02T02:31:52Z",
    "status": "confirmed"
   },
   {
@@ -11740,7 +11766,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-01T02:04:13Z",
+   "retrieved": "2026-12-02T02:31:55Z",
    "status": "confirmed"
   },
   {
@@ -11753,7 +11779,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-01T02:04:15Z",
+   "retrieved": "2026-12-02T02:31:57Z",
    "status": "confirmed"
   },
   {
@@ -11766,7 +11792,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-01T02:04:17Z",
+   "retrieved": "2026-12-02T02:32:00Z",
    "status": "confirmed"
   },
   {
@@ -11779,7 +11805,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-01T02:04:20Z",
+   "retrieved": "2026-12-02T02:32:03Z",
    "status": "confirmed"
   },
   {
@@ -11792,7 +11818,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-01T02:04:22Z",
+   "retrieved": "2026-12-02T02:32:06Z",
    "status": "confirmed"
   },
   {
@@ -11805,7 +11831,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-01T02:04:24Z",
+   "retrieved": "2026-12-02T02:32:08Z",
    "status": "confirmed"
   },
   {
@@ -11818,7 +11844,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-01T02:04:27Z",
+   "retrieved": "2026-12-02T02:32:11Z",
    "status": "confirmed"
   },
   {
@@ -11831,7 +11857,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-01T02:04:29Z",
+   "retrieved": "2026-12-02T02:32:13Z",
    "status": "confirmed"
   },
   {
@@ -11844,7 +11870,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-01T02:04:31Z",
+   "retrieved": "2026-12-02T02:32:16Z",
    "status": "confirmed"
   }
  ]
