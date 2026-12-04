@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:57:52Z",
+ "generated": "2026-12-04T20:52:57Z",
  "sources": [
   {
    "name": "FDA Recalls, Market Withdrawals, & Safety Alerts",
@@ -12,6 +12,237 @@
  ],
  "note": "Collected from FDA.gov every few hours. Not every recall is posted on FDA.gov (USDA FSIS handles most meat, poultry and egg recalls). Always confirm at FDA.gov.",
  "recalls": [
+  {
+   "id": "novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+   "fda_publish_date": "2026-12-04",
+   "brands": "Suspiros Cakes",
+   "product": "Multiple cake products",
+   "types": [
+    "Food & Beverages"
+   ],
+   "reason": "Potential to be contaminated with Listeria monocytogenes",
+   "company": "Novacab S.A.P.I de C.V.",
+   "terminated": false,
+   "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "first_seen": "2026-12-04T20:50:57Z",
+   "retrieved": "2026-12-04T20:51:53Z",
+   "status": "confirmed",
+   "photos": [
+    {
+     "src": "https://www.fda.gov/files/1_tres_leches_cajeta.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/1_tres_leches_cajeta.jpg?itok=kupwWBrC",
+     "alt": "1335 PASTEL TRES LECHES CAJETA 15P \"3 LECHES CAJETA CAKE\""
+    },
+    {
+     "src": "https://www.fda.gov/files/2_pastel_chocobombon.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/2_pastel_chocobombon.jpg?itok=sSYNXF9M",
+     "alt": "1297 PASTEL CHOCOBOMBON 15P \"CHOCOBOMBON CAKE\""
+    },
+    {
+     "src": "https://www.fda.gov/files/3_tres_leches_vanilla_cake.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/3_tres_leches_vanilla_cake.jpg?itok=shxVmfuP",
+     "alt": "1337 PASTEL TRES LECHES 15P \"3 LECHES VAINILLA CAKE\""
+    },
+    {
+     "src": "https://www.fda.gov/files/4_4_leches_cake.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/4_4_leches_cake.jpg?itok=ScJpMqZo",
+     "alt": "1343 PASTEL CUATRO LECHES 15P \"4 LECHES CAKE\""
+    },
+    {
+     "src": "https://www.fda.gov/files/5_3_leches_chocolate_cake.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/5_3_leches_chocolate_cake.jpg?itok=zAAJlFPs",
+     "alt": "1336 PASTEL TRES LECHES CHOCOLATE 15P \"3 LECHES CHOCOLATE CAKE\""
+    },
+    {
+     "src": "https://www.fda.gov/files/6_cajeta.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/6_cajeta.jpg?itok=c7i6k07W",
+     "alt": "1338 PASTEL CAJETA 15P \"CAJETA\""
+    },
+    {
+     "src": "https://www.fda.gov/files/7_3_leches_pina_colada.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/7_3_leches_pina_colada.jpg?itok=bb1dPMbC",
+     "alt": "7651 PASTEL 3 LECHES PINA COLADA 15P \"3 LECHES PINA COLADA\""
+    },
+    {
+     "src": "https://www.fda.gov/files/8_fresa_shake.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/8_fresa_shake.jpg?itok=CyDZOGN2",
+     "alt": "5585 PASTEL FRESA SHAKE 15P \"FRESA SHAKE\""
+    },
+    {
+     "src": "https://www.fda.gov/files/9_carrot_cake.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/9_carrot_cake.jpg?itok=dxNoY727",
+     "alt": "5556 CARROT CAKE 15P \"CARROT CAKE\""
+    },
+    {
+     "src": "https://www.fda.gov/files/10_cookies_and_cream.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/10_cookies_and_cream.jpg?itok=3zb7ATAg",
+     "alt": "1295 PASTEL COOKIES AND CREAM 15P \"COOKIES & CREAM\""
+    },
+    {
+     "src": "https://www.fda.gov/files/11_fantasia_colada.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/11_fantasia_colada.jpg?itok=DwGCMKQe",
+     "alt": "1256 PASTEL PINA COLADA 15P \"FANTASÍA COLADA\""
+    },
+    {
+     "src": "https://www.fda.gov/files/12_choco_shake.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/12_choco_shake.jpg?itok=og8lVl5E",
+     "alt": "5338 PASTEL CHOCO SHAKE 15P \"CHOCO SHAKE\""
+    },
+    {
+     "src": "https://www.fda.gov/files/13_vanilla_shake.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/13_vanilla_shake.jpg?itok=pWNXKnCD",
+     "alt": "1981 PASTEL VANILLA SHAKE 15P \"VAINILLA SHAKE\""
+    },
+    {
+     "src": "https://www.fda.gov/files/14_carajillo.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/14_carajillo.jpg?itok=oiDlrPEK",
+     "alt": "6959 PASTEL CARAJILLO 15P \"CARAJILLO\""
+    },
+    {
+     "src": "https://www.fda.gov/files/15_nutellisimo.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/15_nutellisimo.jpg?itok=VFaPYJD8",
+     "alt": "5654 PASTEL NUTELLISIMO 15P \"NUTELLISIMO\""
+    },
+    {
+     "src": "https://www.fda.gov/files/16_mazapan.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/16_mazapan.jpg?itok=jbt2KxRe",
+     "alt": "1296 PASTEL MAZAPAN 15P \"MAZAPAN\""
+    },
+    {
+     "src": "https://www.fda.gov/files/17_napolitano.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/17_napolitano.jpg?itok=kw2J7-30",
+     "alt": "PNAP PASTEL NAPOLITANO 15P \"NAPOLITANO\""
+    },
+    {
+     "src": "https://www.fda.gov/files/18_chococream.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/18_chococream.jpg?itok=j2tpIE9w",
+     "alt": "1301 PASTEL CHOCOCREAM 15P \"CHOCOCREAM\""
+    },
+    {
+     "src": "https://www.fda.gov/files/19_cherry_blossom.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/19_cherry_blossom.jpg?itok=gTDG8x_5",
+     "alt": "1261 PASTEL CHERRY BLOSSOM 15P \"CHERRY BLOSSOM\""
+    },
+    {
+     "src": "https://www.fda.gov/files/20_choconut.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/20_choconut.jpg?itok=Mt-dWits",
+     "alt": "1300 PASTEL CHOCONUT 15P \"CHOCONUT\""
+    },
+    {
+     "src": "https://www.fda.gov/files/21_black_forest.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/21_black_forest.jpg?itok=e4c6KCtd",
+     "alt": "1339 PASTEL BLACK FOREST 15P \"BLACK FOREST\""
+    },
+    {
+     "src": "https://www.fda.gov/files/22_mangolicious.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/22_mangolicious.jpg?itok=0CjNm4KC",
+     "alt": "1257 PASTEL MANGOLICIOUS 15P \"MANGOLICIOUS\""
+    },
+    {
+     "src": "https://www.fda.gov/files/23_red_velvet.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/23_red_velvet.jpg?itok=6HsoGGNB",
+     "alt": "5378 PASTEL RED VELVET 15P \"RED VELVET\""
+    },
+    {
+     "src": "https://www.fda.gov/files/24_carrot_cheesecake.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/24_carrot_cheesecake.jpg?itok=kN9pTgxR",
+     "alt": "CCZAN CARROT CHEESECAKE \"CARROT CHEESECAKE\""
+    },
+    {
+     "src": "https://www.fda.gov/files/25_cheesecake_cherry.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/25_cheesecake_cherry.jpg?itok=K5LDtO5H",
+     "alt": "1356 CHERRY CHEESECAKE \"CHEESECAKE CHERRY\""
+    },
+    {
+     "src": "https://www.fda.gov/files/26_chocoflan.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/26_chocoflan.jpg?itok=AiELGhK-",
+     "alt": "177 CHOCOFLAN 15P \"CHOCOFLAN\""
+    },
+    {
+     "src": "https://www.fda.gov/files/27_chocobombon_4p.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/27_chocobombon_4p.jpg?itok=lLWacYdx",
+     "alt": "6964 PASTEL CHOCOBOMBON 4P \"CHOCOBOMBON 4P\""
+    },
+    {
+     "src": "https://www.fda.gov/files/28_4_leches_cake_4p.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/28_4_leches_cake_4p.jpg?itok=RgjyZL_0",
+     "alt": "6969 PASTEL CUATRO LECHES 4P \"4 LECHES CAKE 4P\""
+    },
+    {
+     "src": "https://www.fda.gov/files/29_3_leches_vanilla_4p.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/29_3_leches_vanilla_4p.jpg?itok=ZeKfF1VI",
+     "alt": "5212 PASTEL TRES LECHES VAINILLA 4P \"3 LECHES VAINILLA 4P\""
+    },
+    {
+     "src": "https://www.fda.gov/files/30_3_leches_chocolate_4p.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/30_3_leches_chocolate_4p.jpg?itok=IN5nOTaq",
+     "alt": "6135 PASTEL TRES LECHES CHOCOLATE 4P \"3 LECHES CHOCOLATE 4P\""
+    },
+    {
+     "src": "https://www.fda.gov/files/31_red_velvet_4p.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/31_red_velvet_4p.jpg?itok=LY8inufL",
+     "alt": "30143 PASTEL RED VELVET 4P \"RED VELVET 4P\""
+    },
+    {
+     "src": "https://www.fda.gov/files/32_carrot_cake_4p.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/32_carrot_cake_4p.jpg?itok=UP0d8JqQ",
+     "alt": "5209 CARROT CAKE 4P \"CARROT CAKE 4P\""
+    },
+    {
+     "src": "https://www.fda.gov/files/33_nutellisimo_4p.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/33_nutellisimo_4p.jpg?itok=oRe6VpRN",
+     "alt": "6976 PASTEL NUTELLISIMO 4P \"NUTELLISIMO 4P\""
+    },
+    {
+     "src": "https://www.fda.gov/files/34_3_leches_cajeta_4p.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/34_3_leches_cajeta_4p.jpg?itok=Zhsx9eEA",
+     "alt": "6982 PASTEL TRES LECHES CAJETA 4P \"3 LECHES CAJETA 4P\""
+    },
+    {
+     "src": "https://www.fda.gov/files/35_3_leches_pina_colada_4p.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/35_3_leches_pina_colada_4p.jpg?itok=-w0x2PbF",
+     "alt": "7652 TRES LECHES PINA COLADA 4P \"3 LECHES PINA COLADA 4P\""
+    },
+    {
+     "src": "https://www.fda.gov/files/36_napolitano_4p.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/36_napolitano_4p.jpg?itok=aq3BCKF9",
+     "alt": "7656 PASTEL NAPOLITANO 4P \"NAPOLITANO 4P\""
+    },
+    {
+     "src": "https://www.fda.gov/files/37_chococream_4p.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/37_chococream_4p.jpg?itok=-B09CNxb",
+     "alt": "6978 PASTEL CHOCOCREAM 4P \"CHOCOCREAM 4P\""
+    },
+    {
+     "src": "https://www.fda.gov/files/38_pancita_tres_leches_vanilla.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/38_pancita_tres_leches_vanilla.jpg?itok=C7u8IULD",
+     "alt": "7901 TRES LECHES VAINILLA POCKET CAKE \"PANCITA TRES LECHES VAINILLA\""
+    },
+    {
+     "src": "https://www.fda.gov/files/39_pancita_tres_leches.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/39_pancita_tres_leches.jpg?itok=Z8RsmWx3",
+     "alt": "7903 TRES LECHES CHOCOLATE POCKET CAKE \"PANCITA TRES LECHES CHOCOLATE\""
+    },
+    {
+     "src": "https://www.fda.gov/files/40_tres_leches_fresa.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/40_tres_leches_fresa.jpg?itok=WXDKSn00",
+     "alt": "1308 PASTEL TRES LECHES FRESA 15P \"TRES LECHES FRESA\""
+    },
+    {
+     "src": "https://www.fda.gov/files/41_tres_leches_flan_and_cake.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/41_tres_leches_flan_and_cake.jpg?itok=hRSMS3VA",
+     "alt": "1309 TRES LECHES FLAN 15P \"TRES LECHES FLAN AND CAKE\""
+    },
+    {
+     "src": "https://www.fda.gov/files/42_tres_leches_pumpkin_spice_cake.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/42_tres_leches_pumpkin_spice_cake.jpg?itok=Ey7CvQuo",
+     "alt": "157452 PASTEL 3 LECHES PUMPKIN SPICE \"TRES LECHES PUMPKIN SPICE CAKE\""
+    }
+   ],
+   "company_announcement_date": "2026-12-03"
+  },
   {
    "id": "raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
@@ -11648,7 +11879,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-04T07:57:21Z",
+   "retrieved": "2026-12-04T20:51:58Z",
    "status": "confirmed"
   },
   {
@@ -11661,7 +11892,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-04T07:57:23Z",
+   "retrieved": "2026-12-04T20:52:00Z",
    "status": "confirmed"
   },
   {
@@ -11674,7 +11905,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-04T07:57:26Z",
+   "retrieved": "2026-12-04T20:52:20Z",
    "status": "confirmed"
   },
   {
@@ -11687,7 +11918,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-04T07:57:29Z",
+   "retrieved": "2026-12-04T20:52:22Z",
    "status": "confirmed"
   },
   {
@@ -11700,7 +11931,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-04T07:57:31Z",
+   "retrieved": "2026-12-04T20:52:24Z",
    "status": "confirmed"
   },
   {
@@ -11713,7 +11944,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-04T07:57:33Z",
+   "retrieved": "2026-12-04T20:52:26Z",
    "status": "confirmed"
   },
   {
@@ -11726,7 +11957,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-04T07:57:36Z",
+   "retrieved": "2026-12-04T20:52:29Z",
    "status": "confirmed"
   },
   {
@@ -11739,7 +11970,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-04T07:57:38Z",
+   "retrieved": "2026-12-04T20:52:46Z",
    "status": "confirmed"
   },
   {
@@ -11752,7 +11983,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-04T07:57:42Z",
+   "retrieved": "2026-12-04T20:52:48Z",
    "status": "confirmed"
   },
   {
@@ -11765,7 +11996,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-04T07:57:44Z",
+   "retrieved": "2026-12-04T20:52:50Z",
    "status": "confirmed"
   },
   {
@@ -11778,7 +12009,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-04T07:57:47Z",
+   "retrieved": "2026-12-04T20:52:52Z",
    "status": "confirmed"
   },
   {
@@ -11791,7 +12022,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-04T07:57:49Z",
+   "retrieved": "2026-12-04T20:52:54Z",
    "status": "confirmed"
   },
   {
@@ -11804,7 +12035,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-04T07:57:52Z",
+   "retrieved": "2026-12-04T20:52:57Z",
    "status": "confirmed"
   }
  ]
