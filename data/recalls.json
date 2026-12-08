@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T08:13:42Z",
+ "generated": "2026-12-08T02:01:02Z",
  "sources": [
   {
    "name": "FDA Recalls, Market Withdrawals, & Safety Alerts",
@@ -12,6 +12,253 @@
  ],
  "note": "Collected from FDA.gov every few hours. Not every recall is posted on FDA.gov (USDA FSIS handles most meat, poultry and egg recalls). Always confirm at FDA.gov.",
  "recalls": [
+  {
+   "id": "post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
+   "fda_publish_date": "2026-12-07",
+   "brands": "Millville, Malt-O-Meal, Great Value, Mom’s Best Cereals, Chestnut Hill, Amazon Grocery, Golden Valley Cereals, Bowl & Basket, Kiggins, Wegmans, Harris Teeter,",
+   "product": "Cereal",
+   "types": [
+    "Food & Beverages"
+   ],
+   "reason": "Due to a Potential Choking Hazard",
+   "company": "Post Consumer Brands",
+   "terminated": false,
+   "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "first_seen": "2026-12-08T02:00:08Z",
+   "retrieved": "2026-12-08T02:00:13Z",
+   "status": "confirmed",
+   "photos": [
+    {
+     "src": "https://www.fda.gov/files/millville_berry_kids_krunch_13_oz_461962.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/millville_berry_kids_krunch_13_oz_461962.jpg?itok=nPGvRnts",
+     "alt": "Millville Berry Kids Krunch 13 oz (46196)"
+    },
+    {
+     "src": "https://www.fda.gov/files/millville_berry_kids_krunch_13_oz_46196.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/millville_berry_kids_krunch_13_oz_46196.jpg?itok=xn3XDXYz",
+     "alt": "Millville Berry Kids Krunch 13 oz (46196)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_with_marshmallows_32_oz_20757.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_with_marshmallows_32_oz_20757.jpg?itok=Qu4Pzo7O",
+     "alt": "Malt-O-Meal Berry Colossal Crunch with Marshmallows 32 oz (20757)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_with_marshmallows_32_oz_207572.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_with_marshmallows_32_oz_207572.jpg?itok=efPBobgd",
+     "alt": "Malt-O-Meal Berry Colossal Crunch with Marshmallows 32 oz (20757)"
+    },
+    {
+     "src": "https://www.fda.gov/files/great_value_berry_crunch_21_oz_48868.png",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/great_value_berry_crunch_21_oz_48868.png?itok=66Kisxk8",
+     "alt": "Great Value Berry Crunch 21 oz (48868)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_34.5_oz_924782.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_34.5_oz_924782.jpg?itok=UQM3WvdM",
+     "alt": "Malt-O-Meal Berry Colossal Crunch 34.5 oz (92478)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_34.5_oz_92478.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_34.5_oz_92478.jpg?itok=xU9wLXIy",
+     "alt": "Malt-O-Meal Berry Colossal Crunch 34.5 oz (92478)"
+    },
+    {
+     "src": "https://www.fda.gov/files/moms_best_jungle_berry_crunch_13_oz_462932.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/moms_best_jungle_berry_crunch_13_oz_462932.jpg?itok=OiuQjRCG",
+     "alt": "Mom's Best Jungle Berry Crunch 13 oz (46293)"
+    },
+    {
+     "src": "https://www.fda.gov/files/moms_best_jungle_berry_crunch_13_oz_46293.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/moms_best_jungle_berry_crunch_13_oz_46293.jpg?itok=XnTM_JK7",
+     "alt": "Mom's Best Jungle Berry Crunch 13 oz (46293)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_38.50_oz_148622.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_38.50_oz_148622.jpg?itok=N3-pC-x3",
+     "alt": "Malt-O-Meal Berry Colossal Crunch 38.50 oz (14862)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_38.50_oz_14862.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_38.50_oz_14862.jpg?itok=7nhmvCEX",
+     "alt": "Malt-O-Meal Berry Colossal Crunch 38.50 oz (14862)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_16.5_oz_40299.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_16.5_oz_40299.jpg?itok=lYrTU0pH",
+     "alt": "Malt-O-Meal Berry Colossal Crunch 16.5 oz (40299)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_16.5_oz_402992.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_16.5_oz_402992.jpg?itok=LP4biDIO",
+     "alt": "Malt-O-Meal Berry Colossal Crunch 16.5 oz (40299)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_26.00_oz_18897.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_26.00_oz_18897.jpg?itok=QvN0bGmB",
+     "alt": "Malt-O-Meal Berry Colossal Crunch 26.00 oz (18897)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_26.00_oz_188972.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_26.00_oz_188972.jpg?itok=yuFJClWu",
+     "alt": "Malt-O-Meal Berry Colossal Crunch 26.00 oz (18897)"
+    },
+    {
+     "src": "https://www.fda.gov/files/great_value_berry_crunch_21_oz_48868_0.png",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/great_value_berry_crunch_21_oz_48868_0.png?itok=X_nU7cxH",
+     "alt": "Great Value Berry Crunch 21 oz (50434)"
+    },
+    {
+     "src": "https://www.fda.gov/files/chestnut_hill_berry_crunch_13_oz_469802.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/chestnut_hill_berry_crunch_13_oz_469802.jpg?itok=MQoj0sih",
+     "alt": "Chestnut Hill Berry Crunch 13 oz (46980)"
+    },
+    {
+     "src": "https://www.fda.gov/files/chestnut_hill_berry_crunch_13_oz_46980.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/chestnut_hill_berry_crunch_13_oz_46980.jpg?itok=nbAnCCdv",
+     "alt": "Chestnut Hill Berry Crunch 13 oz (46980)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_56_oz_06737.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_56_oz_06737.jpg?itok=p3C-QKav",
+     "alt": "Malt-O-Meal Berry Colossal Crunch 56 oz (06737)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_56_oz_067372.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_56_oz_067372.jpg?itok=AKiIpnaF",
+     "alt": "Malt-O-Meal Berry Colossal Crunch 56 oz (06737)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_10_oz_479482.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_10_oz_479482.jpg?itok=gvakG4hW",
+     "alt": "Malt-O-Meal Berry Colossal Crunch 10 oz (47948)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_10_oz_47948.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_10_oz_47948.jpg?itok=v-sPTlaI",
+     "alt": "Malt-O-Meal Berry Colossal Crunch 10 oz (47948)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_with_marshmallows_24_oz_06284.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_with_marshmallows_24_oz_06284.jpg?itok=Mh_YuThq",
+     "alt": "Malt-O-Meal Berry Colossal Crunch with Marshmallows 24 oz (06284)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_with_marshmallows_24_oz_062842.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_with_marshmallows_24_oz_062842.jpg?itok=1lWrlEum",
+     "alt": "Malt-O-Meal Berry Colossal Crunch with Marshmallows 24 oz (06284)"
+    },
+    {
+     "src": "https://www.fda.gov/files/amazon_grocery_big_berry_crunch_13_oz_46923.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/amazon_grocery_big_berry_crunch_13_oz_46923.jpg?itok=vgP0IMOx",
+     "alt": "Amazon Grocery Big Berry Crunch 13 oz (46923)"
+    },
+    {
+     "src": "https://www.fda.gov/files/amazon_grocery_big_berry_crunch_13_oz_469232.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/amazon_grocery_big_berry_crunch_13_oz_469232.jpg?itok=qiLWIkpM",
+     "alt": "Amazon Grocery Big Berry Crunch 13 oz (46923)"
+    },
+    {
+     "src": "https://www.fda.gov/files/golden_valley_berry_krunch_20_oz_42427.png",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/golden_valley_berry_krunch_20_oz_42427.png?itok=Ag1TbBsZ",
+     "alt": "Golden Valley Berry Krunch 20 oz (42427)"
+    },
+    {
+     "src": "https://www.fda.gov/files/bowl_basket_crispy_crunch_berry_13_oz_43492.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/bowl_basket_crispy_crunch_berry_13_oz_43492.jpg?itok=8F1cQXlL",
+     "alt": "Bowl & Basket Crispy Crunch Berry 13 oz (43492)"
+    },
+    {
+     "src": "https://www.fda.gov/files/kiggins_croco_berry_crunch_13_oz_20856.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/kiggins_croco_berry_crunch_13_oz_20856.jpg?itok=wzPyZ-Ch",
+     "alt": "Kiggins Croco Berry Crunch 13 oz (20856)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_26_oz_31860.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_26_oz_31860.jpg?itok=W-nmXwIn",
+     "alt": "Malt-O-Meal Berry Colossal Crunch 26 oz (31860)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_26_oz_318602.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_26_oz_318602.jpg?itok=m0A1Dcp_",
+     "alt": "Malt-O-Meal Berry Colossal Crunch 26 oz (31860)"
+    },
+    {
+     "src": "https://www.fda.gov/files/wegmans_berry_corn_crunch_13_oz_46477.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/wegmans_berry_corn_crunch_13_oz_46477.jpg?itok=JcWajVOz",
+     "alt": "Wegmans Berry Corn Crunch 13 oz (46477)"
+    },
+    {
+     "src": "https://www.fda.gov/files/wegmans_berry_corn_crunch_13_oz_464772.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/wegmans_berry_corn_crunch_13_oz_464772.jpg?itok=7WfsQHun",
+     "alt": "Wegmans Berry Corn Crunch 13 oz (46477)"
+    },
+    {
+     "src": "https://www.fda.gov/files/harris_teeter_berry_treasure_13_oz_26620.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/harris_teeter_berry_treasure_13_oz_26620.jpg?itok=ONuQkGuV",
+     "alt": "Harris Teeter Berry Treasure 13 oz (26620)Harris Teeter Berry Treasure 13 oz (26620)"
+    },
+    {
+     "src": "https://www.fda.gov/files/harris_teeter_berry_treasure_13_oz_266202.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/harris_teeter_berry_treasure_13_oz_266202.jpg?itok=BNxbKj7C",
+     "alt": "Harris Teeter Berry Treasure 13 oz (26620)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_34.5_oz_410162.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_34.5_oz_410162.jpg?itok=0H2UWgLo",
+     "alt": "Malt-O-Meal Berry Colossal Crunch 34.5 oz (41016)"
+    },
+    {
+     "src": "https://www.fda.gov/files/malt-o-meal_berry_colossal_crunch_34.5_oz_41016.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/malt-o-meal_berry_colossal_crunch_34.5_oz_41016.jpg?itok=dzpwbL5M",
+     "alt": "Malt-O-Meal Berry Colossal Crunch 34.5 oz (41016)"
+    },
+    {
+     "src": "https://www.fda.gov/files/kiggins_croco_berry_crunch_11.7_oz_50801.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/kiggins_croco_berry_crunch_11.7_oz_50801.jpg?itok=SfuuGeYX",
+     "alt": "Kiggins Croco Berry Crunch 11.7 oz (50801)"
+    }
+   ],
+   "company_announcement_date": "2026-12-07"
+  },
+  {
+   "id": "sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
+   "fda_publish_date": "2026-12-07",
+   "brands": "Rabbit Creek",
+   "product": "Rabbit Creek Premium Baking Butterscotch Cookie Mix",
+   "types": [
+    "Food & Beverages"
+   ],
+   "reason": "Due to Undeclared Peanut",
+   "company": "Sunflower Food Company",
+   "terminated": false,
+   "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "first_seen": "2026-12-08T02:00:08Z",
+   "retrieved": "2026-12-08T02:00:15Z",
+   "status": "confirmed",
+   "photos": [
+    {
+     "src": "https://www.fda.gov/files/butterscotch_cookie_mix_cm-603_0.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/butterscotch_cookie_mix_cm-603_0.jpg?itok=qEzxI4T4",
+     "alt": "Rabbit Creek Premium Baking Mix Butterscotch Cookie Mix All Natural Flavors Net Wt. 13.5 oz/382 G"
+    },
+    {
+     "src": "https://www.fda.gov/files/butterscotch_cookie_mix_cm-603_3_0.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/butterscotch_cookie_mix_cm-603_3_0.jpg?itok=lSE5QsH-",
+     "alt": "Best Buy Label 081728 and Inner package with Lot 09626RC00"
+    },
+    {
+     "src": "https://www.fda.gov/files/butterscotch_cookie_mix_cm-6032_0.png",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/butterscotch_cookie_mix_cm-6032_0.png?itok=sBCkZTVZ",
+     "alt": "Rabbit Creek Premium Baking Mix Butterscotch Cookie Mix All Natural Flavors Net Wt. 13.5 oz/382 G"
+    }
+   ],
+   "company_announcement_date": "2026-12-07"
+  },
   {
    "id": "blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
@@ -27,7 +274,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-05T20:29:35Z",
-   "retrieved": "2026-12-06T20:31:22Z",
+   "retrieved": "2026-12-08T02:00:17Z",
    "status": "confirmed",
    "photos": [
     {
@@ -80,7 +327,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-04T20:50:57Z",
-   "retrieved": "2026-12-06T20:31:24Z",
+   "retrieved": "2026-12-08T02:00:20Z",
    "status": "confirmed",
    "photos": [
     {
@@ -11891,7 +12138,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-07T08:13:16Z",
+   "retrieved": "2026-12-08T02:00:24Z",
    "status": "confirmed"
   },
   {
@@ -11904,7 +12151,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-07T08:13:18Z",
+   "retrieved": "2026-12-08T02:00:27Z",
    "status": "confirmed"
   },
   {
@@ -11917,7 +12164,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-07T08:13:20Z",
+   "retrieved": "2026-12-08T02:00:30Z",
    "status": "confirmed"
   },
   {
@@ -11930,7 +12177,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-07T08:13:22Z",
+   "retrieved": "2026-12-08T02:00:33Z",
    "status": "confirmed"
   },
   {
@@ -11943,7 +12190,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-07T08:13:24Z",
+   "retrieved": "2026-12-08T02:00:35Z",
    "status": "confirmed"
   },
   {
@@ -11956,7 +12203,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-07T08:13:26Z",
+   "retrieved": "2026-12-08T02:00:38Z",
    "status": "confirmed"
   },
   {
@@ -11969,7 +12216,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-07T08:13:29Z",
+   "retrieved": "2026-12-08T02:00:41Z",
    "status": "confirmed"
   },
   {
@@ -11982,7 +12229,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-07T08:13:31Z",
+   "retrieved": "2026-12-08T02:00:47Z",
    "status": "confirmed"
   },
   {
@@ -11995,7 +12242,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-07T08:13:33Z",
+   "retrieved": "2026-12-08T02:00:50Z",
    "status": "confirmed"
   },
   {
@@ -12008,7 +12255,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-07T08:13:35Z",
+   "retrieved": "2026-12-08T02:00:52Z",
    "status": "confirmed"
   },
   {
@@ -12021,7 +12268,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-07T08:13:37Z",
+   "retrieved": "2026-12-08T02:00:55Z",
    "status": "confirmed"
   },
   {
@@ -12034,7 +12281,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-07T08:13:40Z",
+   "retrieved": "2026-12-08T02:00:59Z",
    "status": "confirmed"
   },
   {
@@ -12047,7 +12294,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-07T08:13:42Z",
+   "retrieved": "2026-12-08T02:01:02Z",
    "status": "confirmed"
   }
  ]
