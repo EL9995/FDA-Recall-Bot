@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T18:28:48Z",
+ "generated": "2026-12-09T11:23:22Z",
  "sources": [
   {
    "name": "FDA Recalls, Market Withdrawals, & Safety Alerts",
@@ -12,6 +12,42 @@
  ],
  "note": "Collected from FDA.gov every few hours. Not every recall is posted on FDA.gov (USDA FSIS handles most meat, poultry and egg recalls). Always confirm at FDA.gov.",
  "recalls": [
+  {
+   "id": "gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml",
+   "fda_publish_date": "2026-12-08",
+   "brands": "Glenmark",
+   "product": "Phytonadione Injectable Emulsion, USP 10mg/mL",
+   "types": [
+    "Medical Devices"
+   ],
+   "reason": "Difficulty breaking open the Phytonadione Injectable Emulsion resulting in reported instances of glass shattering and user injury.",
+   "company": "Gland Pharma Ltd.",
+   "terminated": false,
+   "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "first_seen": "2026-12-09T11:22:38Z",
+   "retrieved": "2026-12-09T11:22:42Z",
+   "status": "confirmed",
+   "photos": [
+    {
+     "src": "https://www.fda.gov/files/product_carton.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/product_carton.jpg?itok=Sa4m7KRA",
+     "alt": "Label for Phytonadione Injectable Emulsion, USP 10mg/mL, Single-Dose Ampul, 1mL"
+    },
+    {
+     "src": "https://www.fda.gov/files/product_label.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/product_label.jpg?itok=Zv4X-0C_",
+     "alt": "Carton Label for Phytonadione Injectable Emulsion, USP 10mg/mL, Single-Dose Ampul, 1mL"
+    },
+    {
+     "src": "https://www.fda.gov/files/tray_label.jpg",
+     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/tray_label.jpg?itok=TL1rGfjo",
+     "alt": "Tray Label for Phytonadione Injectable Emulsion, USP 10mg/mL, Single-Dose Ampul, 1mL"
+    }
+   ],
+   "company_announcement_date": "2026-12-08"
+  },
   {
    "id": "post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
@@ -27,7 +63,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-08T02:00:08Z",
-   "retrieved": "2026-12-08T02:00:13Z",
+   "retrieved": "2026-12-09T11:22:44Z",
    "status": "confirmed",
    "photos": [
     {
@@ -238,7 +274,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-08T02:00:08Z",
-   "retrieved": "2026-12-08T02:00:15Z",
+   "retrieved": "2026-12-09T11:22:46Z",
    "status": "confirmed",
    "photos": [
     {
@@ -274,7 +310,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-05T20:29:35Z",
-   "retrieved": "2026-12-08T02:00:17Z",
+   "retrieved": "2026-12-09T11:22:48Z",
    "status": "confirmed",
    "photos": [
     {
@@ -327,7 +363,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-04T20:50:57Z",
-   "retrieved": "2026-12-08T02:00:20Z",
+   "retrieved": "2026-12-09T11:22:51Z",
    "status": "confirmed",
    "photos": [
     {
@@ -12138,7 +12174,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-08T18:28:19Z",
+   "retrieved": "2026-12-09T11:22:55Z",
    "status": "confirmed"
   },
   {
@@ -12151,7 +12187,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-08T18:28:21Z",
+   "retrieved": "2026-12-09T11:22:57Z",
    "status": "confirmed"
   },
   {
@@ -12164,7 +12200,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-08T18:28:24Z",
+   "retrieved": "2026-12-09T11:23:00Z",
    "status": "confirmed"
   },
   {
@@ -12177,7 +12213,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-08T18:28:27Z",
+   "retrieved": "2026-12-09T11:23:02Z",
    "status": "confirmed"
   },
   {
@@ -12190,7 +12226,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-08T18:28:29Z",
+   "retrieved": "2026-12-09T11:23:04Z",
    "status": "confirmed"
   },
   {
@@ -12203,7 +12239,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-08T18:28:32Z",
+   "retrieved": "2026-12-09T11:23:07Z",
    "status": "confirmed"
   },
   {
@@ -12216,7 +12252,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-08T18:28:34Z",
+   "retrieved": "2026-12-09T11:23:09Z",
    "status": "confirmed"
   },
   {
@@ -12229,7 +12265,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-08T18:28:36Z",
+   "retrieved": "2026-12-09T11:23:11Z",
    "status": "confirmed"
   },
   {
@@ -12242,7 +12278,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-08T18:28:39Z",
+   "retrieved": "2026-12-09T11:23:13Z",
    "status": "confirmed"
   },
   {
@@ -12255,7 +12291,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-08T18:28:41Z",
+   "retrieved": "2026-12-09T11:23:15Z",
    "status": "confirmed"
   },
   {
@@ -12268,7 +12304,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-08T18:28:44Z",
+   "retrieved": "2026-12-09T11:23:17Z",
    "status": "confirmed"
   },
   {
@@ -12281,7 +12317,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-08T18:28:46Z",
+   "retrieved": "2026-12-09T11:23:19Z",
    "status": "confirmed"
   },
   {
@@ -12294,7 +12330,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-08T18:28:48Z",
+   "retrieved": "2026-12-09T11:23:22Z",
    "status": "confirmed"
   }
  ]
