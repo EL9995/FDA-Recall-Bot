@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:17:18Z",
+ "generated": "2026-12-20T17:25:07Z",
  "sources": [
   {
    "name": "FDA Recalls, Market Withdrawals, & Safety Alerts",
@@ -12,6 +12,46 @@
  ],
  "note": "Collected from FDA.gov every few hours. Not every recall is posted on FDA.gov (USDA FSIS handles most meat, poultry and egg recalls). Always confirm at FDA.gov.",
  "recalls": [
+  {
+   "id": "organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
+   "fda_publish_date": "2026-12-19",
+   "brands": "organicgirl",
+   "product": "Baby Spring Mix",
+   "types": [
+    "Food & Beverages"
+   ],
+   "reason": "Potential contamination with Listeria monocytogenes.",
+   "company": "Organicgirl",
+   "terminated": false,
+   "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "first_seen": "2026-12-20T17:24:22Z",
+   "retrieved": "2026-12-20T17:24:28Z",
+   "status": "confirmed",
+   "photos": [],
+   "company_announcement_date": "2026-12-19"
+  },
+  {
+   "id": "raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
+   "fda_publish_date": "2026-12-18",
+   "brands": "Raley's",
+   "product": "Fruit Cocktail in peach and pear juice from concentrate",
+   "types": [
+    "Food & Beverages"
+   ],
+   "reason": "Elevated levels of lead detected in the product.",
+   "company": "Raley's",
+   "terminated": false,
+   "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "first_seen": "2026-12-20T17:24:22Z",
+   "retrieved": "2026-12-20T17:24:30Z",
+   "status": "confirmed",
+   "photos": [],
+   "company_announcement_date": "2026-12-18"
+  },
   {
    "id": "gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
@@ -198,7 +238,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-16T21:04:08Z",
-   "retrieved": "2026-12-19T21:18:37Z",
+   "retrieved": "2026-12-20T17:24:32Z",
    "status": "confirmed",
    "photos": [
     {
@@ -230,7 +270,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-16T21:04:08Z",
-   "retrieved": "2026-12-19T21:18:39Z",
+   "retrieved": "2026-12-20T17:24:35Z",
    "status": "confirmed",
    "photos": [
     {
@@ -12073,7 +12113,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-20T12:16:51Z",
+   "retrieved": "2026-12-20T17:24:40Z",
    "status": "confirmed"
   },
   {
@@ -12086,7 +12126,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-20T12:16:54Z",
+   "retrieved": "2026-12-20T17:24:42Z",
    "status": "confirmed"
   },
   {
@@ -12099,7 +12139,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-20T12:16:57Z",
+   "retrieved": "2026-12-20T17:24:44Z",
    "status": "confirmed"
   },
   {
@@ -12112,7 +12152,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-20T12:16:59Z",
+   "retrieved": "2026-12-20T17:24:47Z",
    "status": "confirmed"
   },
   {
@@ -12125,7 +12165,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-20T12:17:01Z",
+   "retrieved": "2026-12-20T17:24:49Z",
    "status": "confirmed"
   },
   {
@@ -12138,7 +12178,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-20T12:17:03Z",
+   "retrieved": "2026-12-20T17:24:51Z",
    "status": "confirmed"
   },
   {
@@ -12151,7 +12191,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-20T12:17:05Z",
+   "retrieved": "2026-12-20T17:24:53Z",
    "status": "confirmed"
   },
   {
@@ -12164,7 +12204,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-20T12:17:08Z",
+   "retrieved": "2026-12-20T17:24:56Z",
    "status": "confirmed"
   },
   {
@@ -12177,7 +12217,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-20T12:17:10Z",
+   "retrieved": "2026-12-20T17:24:58Z",
    "status": "confirmed"
   },
   {
@@ -12190,7 +12230,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-20T12:17:12Z",
+   "retrieved": "2026-12-20T17:25:00Z",
    "status": "confirmed"
   },
   {
@@ -12203,7 +12243,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-20T12:17:14Z",
+   "retrieved": "2026-12-20T17:25:02Z",
    "status": "confirmed"
   },
   {
@@ -12216,7 +12256,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-20T12:17:16Z",
+   "retrieved": "2026-12-20T17:25:04Z",
    "status": "confirmed"
   },
   {
@@ -12229,7 +12269,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-20T12:17:18Z",
+   "retrieved": "2026-12-20T17:25:07Z",
    "status": "confirmed"
   }
  ]
