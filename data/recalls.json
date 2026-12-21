@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T05:42:42Z",
+ "generated": "2026-12-21T15:23:04Z",
  "sources": [
   {
    "name": "FDA Recalls, Market Withdrawals, & Safety Alerts",
@@ -27,7 +27,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-20T17:24:22Z",
-   "retrieved": "2026-12-20T17:24:28Z",
+   "retrieved": "2026-12-21T15:22:22Z",
    "status": "confirmed",
    "photos": [],
    "company_announcement_date": "2026-12-19"
@@ -47,7 +47,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-20T17:24:22Z",
-   "retrieved": "2026-12-20T17:24:30Z",
+   "retrieved": "2026-12-21T15:22:24Z",
    "status": "confirmed",
    "photos": [],
    "company_announcement_date": "2026-12-18"
@@ -238,7 +238,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-16T21:04:08Z",
-   "retrieved": "2026-12-20T17:24:32Z",
+   "retrieved": "2026-12-21T15:22:26Z",
    "status": "confirmed",
    "photos": [
     {
@@ -270,7 +270,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-16T21:04:08Z",
-   "retrieved": "2026-12-20T17:24:35Z",
+   "retrieved": "2026-12-21T15:22:28Z",
    "status": "confirmed",
    "photos": [
     {
@@ -476,7 +476,10 @@
    "fda_publish_date": "2026-12-10",
    "brands": "Iyasa Holistics",
    "product": "Organic Neem Leaf Powder",
-   "types": [],
+   "types": [
+    "Food & Beverages",
+    "Foodborne Illness"
+   ],
    "reason": "Potential to be contaminated with Salmonella",
    "company": "Iyasa Holistics, LLC.",
    "terminated": false,
@@ -12086,7 +12089,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-21T05:42:15Z",
+   "retrieved": "2026-12-21T15:22:33Z",
    "status": "confirmed"
   },
   {
@@ -12099,7 +12102,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-21T05:42:17Z",
+   "retrieved": "2026-12-21T15:22:35Z",
    "status": "confirmed"
   },
   {
@@ -12112,7 +12115,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-21T05:42:20Z",
+   "retrieved": "2026-12-21T15:22:38Z",
    "status": "confirmed"
   },
   {
@@ -12125,7 +12128,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-21T05:42:22Z",
+   "retrieved": "2026-12-21T15:22:40Z",
    "status": "confirmed"
   },
   {
@@ -12138,7 +12141,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-21T05:42:24Z",
+   "retrieved": "2026-12-21T15:22:43Z",
    "status": "confirmed"
   },
   {
@@ -12151,7 +12154,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-21T05:42:26Z",
+   "retrieved": "2026-12-21T15:22:46Z",
    "status": "confirmed"
   },
   {
@@ -12164,7 +12167,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-21T05:42:28Z",
+   "retrieved": "2026-12-21T15:22:48Z",
    "status": "confirmed"
   },
   {
@@ -12177,7 +12180,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-21T05:42:30Z",
+   "retrieved": "2026-12-21T15:22:51Z",
    "status": "confirmed"
   },
   {
@@ -12190,7 +12193,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-21T05:42:32Z",
+   "retrieved": "2026-12-21T15:22:54Z",
    "status": "confirmed"
   },
   {
@@ -12203,7 +12206,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-21T05:42:34Z",
+   "retrieved": "2026-12-21T15:22:56Z",
    "status": "confirmed"
   },
   {
@@ -12216,7 +12219,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-21T05:42:37Z",
+   "retrieved": "2026-12-21T15:22:59Z",
    "status": "confirmed"
   },
   {
@@ -12229,7 +12232,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-21T05:42:40Z",
+   "retrieved": "2026-12-21T15:23:01Z",
    "status": "confirmed"
   },
   {
@@ -12242,7 +12245,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-21T05:42:42Z",
+   "retrieved": "2026-12-21T15:23:04Z",
    "status": "confirmed"
   }
  ]
