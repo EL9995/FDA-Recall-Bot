@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T22:58:35Z",
+ "generated": "2026-12-24T06:05:27Z",
  "sources": [
   {
    "name": "FDA Recalls, Market Withdrawals, & Safety Alerts",
@@ -12090,139 +12090,6 @@
     }
    ],
    "company_announcement_date": "2025-12-24"
-  },
-  {
-   "id": "recall-notice-willy-petes-chocolate-company-llc-harwinton-issues-recall-chocolate-bars-due-almonds",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/recall-notice-willy-petes-chocolate-company-llc-harwinton-issues-recall-chocolate-bars-due-almonds",
-   "fda_publish_date": "2025-12-23",
-   "brands": "Willy Pete’s Chocolates",
-   "product": "Almond Despair chocolate bar",
-   "types": [
-    "Food & Beverages",
-    "Allergens"
-   ],
-   "reason": "Potential or Undeclared Allergen - Almond",
-   "company": "Willy Pete’s Chocolate Company LLC",
-   "terminated": false,
-   "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
-   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-   "first_seen": "2026-10-06T06:01:01Z",
-   "retrieved": "2026-10-06T06:39:03Z",
-   "status": "confirmed",
-   "photos": [
-    {
-     "src": "https://www.fda.gov/files/image_1_217.jpg",
-     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/image_1_217.jpg?itok=mU2x03Nt",
-     "alt": "“Almond Despair, Not so Joyous”"
-    },
-    {
-     "src": "https://www.fda.gov/files/image_2_170.jpg",
-     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/image_2_170.jpg?itok=6_bq7AWt",
-     "alt": "“Back label, Ingredients”"
-    }
-   ],
-   "company_announcement_date": "2025-12-22"
-  },
-  {
-   "id": "atwaters-issues-allergy-alert-undeclared-tree-nut-allergen-cookie-tin-labels",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/atwaters-issues-allergy-alert-undeclared-tree-nut-allergen-cookie-tin-labels",
-   "fda_publish_date": "2025-12-23",
-   "brands": "Atwater's",
-   "product": "Cookie tins",
-   "types": [
-    "Food & Beverages",
-    "Allergens"
-   ],
-   "reason": "Undeclared tree nut allergens, almonds, pecans, and walnuts.",
-   "company": "Atwater's",
-   "terminated": false,
-   "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
-   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-   "first_seen": "2026-10-06T06:01:01Z",
-   "retrieved": "2026-10-06T06:39:06Z",
-   "status": "confirmed",
-   "photos": [
-    {
-     "src": "https://www.fda.gov/files/processed-7807d1a2-0c7d-4e5d-85c6-84ff35edd04f.jpeg",
-     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/processed-7807d1a2-0c7d-4e5d-85c6-84ff35edd04f.jpeg?itok=1u_bXfbe",
-     "alt": "Atwater’s Cookie Tin, top of package"
-    },
-    {
-     "src": "https://www.fda.gov/files/processed-6af3be1b-a5ad-45e6-b7e8-a9873f8b87c4.jpeg",
-     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/processed-6af3be1b-a5ad-45e6-b7e8-a9873f8b87c4.jpeg?itok=9oNsO2Qy",
-     "alt": "Atwater’s Cookie Tin, bottom of package"
-    }
-   ],
-   "company_announcement_date": "2025-12-22"
-  },
-  {
-   "id": "gregorys-foods-issues-allergy-alert-undeclared-peanuts-bag-full-cookies-white-chocolate-macadamia",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gregorys-foods-issues-allergy-alert-undeclared-peanuts-bag-full-cookies-white-chocolate-macadamia",
-   "fda_publish_date": "2025-12-23",
-   "brands": "Gregory's Foods",
-   "product": "Bag Full of Cookies White Chocolate Macadamia Nut Frozen Cookie Dough",
-   "types": [
-    "Food & Beverages",
-    "Allergens"
-   ],
-   "reason": "Undeclared peanuts",
-   "company": "Gregory's Foods, Inc.",
-   "terminated": false,
-   "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
-   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-   "first_seen": "2026-10-06T06:01:01Z",
-   "retrieved": "2026-10-06T06:39:08Z",
-   "status": "confirmed",
-   "photos": [
-    {
-     "src": "https://www.fda.gov/files/picture1_9.jpg",
-     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/picture1_9.jpg?itok=adlK6qGY",
-     "alt": "Product packaging showing the \"Bag Full of Cookies\" White Chocolate Macadamia Nut label"
-    }
-   ],
-   "company_announcement_date": "2025-12-23"
-  },
-  {
-   "id": "silvestri-sweets-expands-voluntary-allergy-alert-undeclared-pecan-and-wheat-cookie-butter-holiday",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/silvestri-sweets-expands-voluntary-allergy-alert-undeclared-pecan-and-wheat-cookie-butter-holiday",
-   "fda_publish_date": "2025-12-23",
-   "brands": "Choceur",
-   "product": "Holiday Bark",
-   "types": [
-    "Food & Beverages",
-    "Allergens"
-   ],
-   "reason": "Undeclared pecans and wheat",
-   "company": "Silvestri Sweet, Inc.",
-   "terminated": true,
-   "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
-   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-   "first_seen": "2026-10-06T06:01:01Z",
-   "retrieved": "2026-10-06T06:39:10Z",
-   "status": "confirmed",
-   "photos": [
-    {
-     "src": "https://www.fda.gov/files/image_1_218.jpg",
-     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/image_1_218.jpg?itok=_M4KI4Nk",
-     "alt": "Front label panel of Choceur Cookie Butter Holiday Bark in 5 oz. bags."
-    },
-    {
-     "src": "https://www.fda.gov/files/image_2_171.jpg",
-     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/image_2_171.jpg?itok=1KLNqCcX",
-     "alt": "Back label panel of Choceur Cookie Butter Holiday Bark in 5 oz. bags."
-    },
-    {
-     "src": "https://www.fda.gov/files/image_3_92.jpg",
-     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/image_3_92.jpg?itok=FZoXpeEl",
-     "alt": "Front label panel of Choceur Pecan Cranberry & Cinnamon Holiday Bark in 5 oz. bags"
-    },
-    {
-     "src": "https://www.fda.gov/files/image_4_68.jpg",
-     "thumb": "https://www.fda.gov/files/styles/recall_image_small/public/image_4_68.jpg?itok=DL7Lf8Jd",
-     "alt": "Back label panel of Choceur Pecan Cranberry & Cinnamon Holiday bark in 5 oz. bags"
-    }
-   ],
-   "company_announcement_date": "2025-12-22"
   }
  ],
  "major": [
@@ -12236,7 +12103,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-23T22:58:06Z",
+   "retrieved": "2026-12-24T06:05:01Z",
    "status": "confirmed"
   },
   {
@@ -12249,7 +12116,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-23T22:58:08Z",
+   "retrieved": "2026-12-24T06:05:03Z",
    "status": "confirmed"
   },
   {
@@ -12262,7 +12129,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-23T22:58:11Z",
+   "retrieved": "2026-12-24T06:05:06Z",
    "status": "confirmed"
   },
   {
@@ -12275,7 +12142,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-23T22:58:14Z",
+   "retrieved": "2026-12-24T06:05:08Z",
    "status": "confirmed"
   },
   {
@@ -12288,7 +12155,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-23T22:58:17Z",
+   "retrieved": "2026-12-24T06:05:10Z",
    "status": "confirmed"
   },
   {
@@ -12301,7 +12168,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-23T22:58:19Z",
+   "retrieved": "2026-12-24T06:05:12Z",
    "status": "confirmed"
   },
   {
@@ -12314,7 +12181,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-23T22:58:21Z",
+   "retrieved": "2026-12-24T06:05:14Z",
    "status": "confirmed"
   },
   {
@@ -12327,7 +12194,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-23T22:58:24Z",
+   "retrieved": "2026-12-24T06:05:16Z",
    "status": "confirmed"
   },
   {
@@ -12340,7 +12207,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-23T22:58:26Z",
+   "retrieved": "2026-12-24T06:05:18Z",
    "status": "confirmed"
   },
   {
@@ -12353,7 +12220,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-23T22:58:28Z",
+   "retrieved": "2026-12-24T06:05:20Z",
    "status": "confirmed"
   },
   {
@@ -12366,7 +12233,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-23T22:58:30Z",
+   "retrieved": "2026-12-24T06:05:23Z",
    "status": "confirmed"
   },
   {
@@ -12379,7 +12246,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-23T22:58:32Z",
+   "retrieved": "2026-12-24T06:05:25Z",
    "status": "confirmed"
   },
   {
@@ -12392,7 +12259,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-23T22:58:35Z",
+   "retrieved": "2026-12-24T06:05:27Z",
    "status": "confirmed"
   }
  ]
