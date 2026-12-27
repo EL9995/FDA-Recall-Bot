@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T21:51:57Z",
+ "generated": "2026-12-27T05:46:24Z",
  "sources": [
   {
    "name": "FDA Recalls, Market Withdrawals, & Safety Alerts",
@@ -54,7 +54,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-25T05:59:58Z",
-   "retrieved": "2026-12-26T05:53:53Z",
+   "retrieved": "2026-12-27T05:45:55Z",
    "status": "confirmed",
    "photos": [
     {
@@ -12071,37 +12071,6 @@
     }
    ],
    "company_announcement_date": "2025-12-23"
-  },
-  {
-   "id": "gold-star-distribution-inc-issues-recall-certain-fda-regulated-products-three-states-including-drugs",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gold-star-distribution-inc-issues-recall-certain-fda-regulated-products-three-states-including-drugs",
-   "fda_publish_date": "2025-12-26",
-   "brands": "Multiple brand names",
-   "product": "All FDA-regulated products held at facility including drugs, medical devices, cosmetics, dietary supplements, human food, and pet food",
-   "types": [
-    "Animal & Veterinary",
-    "Foodborne Illness",
-    "Cosmetics",
-    "Foodborne Illness",
-    "Dietary Supplements",
-    "Foodborne Illness",
-    "Drugs",
-    "Foodborne Illness",
-    "Food & Beverages",
-    "Foodborne Illness",
-    "Medical Devices",
-    "Foodborne Illness"
-   ],
-   "reason": "Potential Salmonella contamination, presence of rodent and avian contamination and insanitary conditions during the storage process.",
-   "company": "Gold Star Distribution, Inc.",
-   "terminated": false,
-   "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
-   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-   "first_seen": "2026-10-06T06:01:01Z",
-   "retrieved": "2026-10-06T06:38:59Z",
-   "status": "confirmed",
-   "photos": [],
-   "company_announcement_date": "2025-12-27"
   }
  ],
  "major": [
@@ -12115,7 +12084,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-26T21:51:30Z",
+   "retrieved": "2026-12-27T05:46:00Z",
    "status": "confirmed"
   },
   {
@@ -12128,7 +12097,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-26T21:51:33Z",
+   "retrieved": "2026-12-27T05:46:02Z",
    "status": "confirmed"
   },
   {
@@ -12141,7 +12110,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-26T21:51:35Z",
+   "retrieved": "2026-12-27T05:46:04Z",
    "status": "confirmed"
   },
   {
@@ -12154,7 +12123,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-26T21:51:37Z",
+   "retrieved": "2026-12-27T05:46:06Z",
    "status": "confirmed"
   },
   {
@@ -12167,7 +12136,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-26T21:51:39Z",
+   "retrieved": "2026-12-27T05:46:08Z",
    "status": "confirmed"
   },
   {
@@ -12180,7 +12149,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-26T21:51:41Z",
+   "retrieved": "2026-12-27T05:46:10Z",
    "status": "confirmed"
   },
   {
@@ -12193,7 +12162,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-26T21:51:44Z",
+   "retrieved": "2026-12-27T05:46:12Z",
    "status": "confirmed"
   },
   {
@@ -12206,7 +12175,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-26T21:51:46Z",
+   "retrieved": "2026-12-27T05:46:14Z",
    "status": "confirmed"
   },
   {
@@ -12219,7 +12188,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-26T21:51:48Z",
+   "retrieved": "2026-12-27T05:46:16Z",
    "status": "confirmed"
   },
   {
@@ -12232,7 +12201,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-26T21:51:50Z",
+   "retrieved": "2026-12-27T05:46:18Z",
    "status": "confirmed"
   },
   {
@@ -12245,7 +12214,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-26T21:51:52Z",
+   "retrieved": "2026-12-27T05:46:20Z",
    "status": "confirmed"
   },
   {
@@ -12258,7 +12227,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-26T21:51:54Z",
+   "retrieved": "2026-12-27T05:46:22Z",
    "status": "confirmed"
   },
   {
@@ -12271,7 +12240,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-26T21:51:57Z",
+   "retrieved": "2026-12-27T05:46:24Z",
    "status": "confirmed"
   }
  ]
