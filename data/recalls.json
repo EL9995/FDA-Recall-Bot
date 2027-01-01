@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T19:53:05Z",
+ "generated": "2027-01-01T06:56:03Z",
  "sources": [
   {
    "name": "FDA Recalls, Market Withdrawals, & Safety Alerts",
@@ -29,7 +29,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-31T06:22:10Z",
-   "retrieved": "2026-12-31T06:22:17Z",
+   "retrieved": "2027-01-01T06:55:18Z",
    "status": "confirmed",
    "photos": [
     {
@@ -65,7 +65,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-31T06:22:10Z",
-   "retrieved": "2026-12-31T06:22:19Z",
+   "retrieved": "2027-01-01T06:55:20Z",
    "status": "confirmed",
    "photos": [
     {
@@ -79,7 +79,8 @@
      "alt": "Label for Great Value 70% Ethyl Alcohol Sanitizing Spray, 32 oz"
     }
    ],
-   "company_announcement_date": "2026-12-31"
+   "company_announcement_date": "2026-12-31",
+   "notice_changed": "2027-01-01T06:55:20Z"
   },
   {
    "id": "gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la",
@@ -96,10 +97,11 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-31T06:22:10Z",
-   "retrieved": "2026-12-31T06:22:21Z",
+   "retrieved": "2027-01-01T06:55:22Z",
    "status": "confirmed",
    "photos": [],
-   "company_announcement_date": "2026-12-31"
+   "company_announcement_date": "2026-12-31",
+   "notice_changed": "2027-01-01T06:55:22Z"
   },
   {
    "id": "original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens",
@@ -138,7 +140,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-30T06:27:30Z",
-   "retrieved": "2026-12-31T06:22:23Z",
+   "retrieved": "2027-01-01T06:55:25Z",
    "status": "confirmed",
    "photos": [],
    "company_announcement_date": "2026-12-28"
@@ -159,7 +161,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-29T07:07:30Z",
-   "retrieved": "2026-12-31T06:22:25Z",
+   "retrieved": "2027-01-01T06:55:27Z",
    "status": "confirmed",
    "photos": [
     {
@@ -254,7 +256,7 @@
    "source": "FDA Recalls, Market Withdrawals, & Safety Alerts",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "first_seen": "2026-12-25T05:59:58Z",
-   "retrieved": "2026-12-31T06:22:27Z",
+   "retrieved": "2027-01-01T06:55:29Z",
    "status": "confirmed",
    "photos": [
     {
@@ -12284,7 +12286,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-31T19:52:32Z",
+   "retrieved": "2027-01-01T06:55:33Z",
    "status": "confirmed"
   },
   {
@@ -12297,7 +12299,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-31T19:52:34Z",
+   "retrieved": "2027-01-01T06:55:35Z",
    "status": "confirmed"
   },
   {
@@ -12310,7 +12312,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-31T19:52:36Z",
+   "retrieved": "2027-01-01T06:55:38Z",
    "status": "confirmed"
   },
   {
@@ -12323,7 +12325,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-31T19:52:39Z",
+   "retrieved": "2027-01-01T06:55:41Z",
    "status": "confirmed"
   },
   {
@@ -12336,7 +12338,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-31T19:52:42Z",
+   "retrieved": "2027-01-01T06:55:44Z",
    "status": "confirmed"
   },
   {
@@ -12349,7 +12351,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-31T19:52:45Z",
+   "retrieved": "2027-01-01T06:55:46Z",
    "status": "confirmed"
   },
   {
@@ -12362,7 +12364,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-31T19:52:48Z",
+   "retrieved": "2027-01-01T06:55:49Z",
    "status": "confirmed"
   },
   {
@@ -12375,7 +12377,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-31T19:52:51Z",
+   "retrieved": "2027-01-01T06:55:51Z",
    "status": "confirmed"
   },
   {
@@ -12388,7 +12390,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-31T19:52:54Z",
+   "retrieved": "2027-01-01T06:55:54Z",
    "status": "confirmed"
   },
   {
@@ -12401,7 +12403,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-31T19:52:56Z",
+   "retrieved": "2027-01-01T06:55:56Z",
    "status": "confirmed"
   },
   {
@@ -12414,7 +12416,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-31T19:53:00Z",
+   "retrieved": "2027-01-01T06:55:58Z",
    "status": "confirmed"
   },
   {
@@ -12427,7 +12429,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-31T19:53:02Z",
+   "retrieved": "2027-01-01T06:56:00Z",
    "status": "confirmed"
   },
   {
@@ -12440,7 +12442,7 @@
    "updated_seen": null,
    "source": "FDA Major Product Recalls",
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/major-product-recalls",
-   "retrieved": "2026-12-31T19:53:05Z",
+   "retrieved": "2027-01-01T06:56:03Z",
    "status": "confirmed"
   }
  ]
